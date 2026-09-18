@@ -121,21 +121,24 @@
   const note = document.getElementById('formNote');
   if (!form) return;
 
-  form.addEventListener('submit', (e) => {
+ 
+  const FORMSPREE_ENDPOINT = 'https://formspree.io/f/meaoorbv';
+
+  form.addEventListener('submit', async (e) => {
     e.preventDefault();
     note.className = 'form__note';
+    note.textContent = '';
 
     const name    = form.name.value.trim();
     const email   = form.email.value.trim();
     const message = form.message.value.trim();
 
-    // Basic validation
+    // Validasi
     if (!name || !email || !message) {
       note.textContent = 'Harap isi semua kolom.';
       note.classList.add('error');
       return;
     }
-
     const emailRe = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
     if (!emailRe.test(email)) {
       note.textContent = 'Format email tidak valid.';
@@ -143,17 +146,37 @@
       return;
     }
 
-    // Simulate send (replace with fetch() to a backend/formspree later)
-    const btn = form.querySelector('.btn');
-    btn.disabled = true;
-    btn.querySelector('.btn-text').textContent = 'Mengirim…';
+    // Loading state
+    const btn     = form.querySelector('.btn');
+    const btnText = btn.querySelector('.btn-text');
+    btn.disabled      = true;
+    btnText.textContent = 'Mengirim…';
 
-    setTimeout(() => {
-      note.textContent = '✅ Pesan terkirim! Saya akan segera membalas.';
-      form.reset();
-      btn.disabled = false;
-      btn.querySelector('.btn-text').textContent = 'Kirim Pesan';
-    }, 1400);
+    try {
+      const res = await fetch(FORMSPREE_ENDPOINT, {
+        method:  'POST',
+        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        body: JSON.stringify({ name, email, message }),
+      });
+
+      const data = await res.json();
+
+      if (res.ok) {
+        note.textContent = '✅ Pesan terkirim! Saya akan segera membalas.';
+        form.reset();
+      } else {
+        // Formspree error detail
+        const errMsg = data?.errors?.map(e => e.message).join(', ') || 'Gagal mengirim pesan.';
+        note.textContent = `❌ ${errMsg}`;
+        note.classList.add('error');
+      }
+    } catch (err) {
+      note.textContent = '❌ Koneksi gagal. Coba lagi beberapa saat.';
+      note.classList.add('error');
+    } finally {
+      btn.disabled      = false;
+      btnText.textContent = 'Kirim Pesan';
+    }
   });
 })();
 
