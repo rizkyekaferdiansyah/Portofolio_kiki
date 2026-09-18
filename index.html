@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rizky Eka Ferdiansyah — Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap"
+    rel="stylesheet"
+  />
+</head>
+<body>
+
+  <!-- ─── CURSOR GLOW ─────────────────────────────────────────── -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- ─── NAV ─────────────────────────────────────────────────── -->
+  <nav class="nav" id="nav">
+    <a href="#hero" class="nav__brand">
+      <div class="nav__logo-img">
+        <img src="assets/image/foto profil.jpg" alt="Rizky Eka Ferdiansyah" />
+      </div>
+      <span class="nav__brand-name">Rizky Eka Ferdiansyah</span>
+    </a>
+    <button class="nav__burger" id="navBurger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav__links" id="navLinks">
+      <li><a href="#hero"       class="nav__link">Beranda</a></li>
+      <li><a href="#about"      class="nav__link">Tentang</a></li>
+      <li><a href="#skills"     class="nav__link">Keahlian</a></li>
+      <li><a href="#projects"   class="nav__link">Proyek</a></li>
+      <li><a href="#experience" class="nav__link">Pengalaman</a></li>
+      <li><a href="#contact"    class="nav__link">Kontak</a></li>
+    </ul>
+  </nav>
+
+  <!-- ─── HERO ─────────────────────────────────────────────────── -->
+  <section class="hero" id="hero">
+    <div class="hero__bg-grid"></div>
+    <div class="hero__content">
+      <p class="hero__eyebrow reveal">Halo, saya</p>
+      <h1 class="hero__name reveal">
+        Rizky Eka<br /><span class="accent">Ferdiansyah</span>
+      </h1>
+      <p class="hero__tagline reveal">
+        Software &amp; Data Enthusiast &nbsp;·&nbsp; S1 Informatika UPY
+      </p>
+      <div class="hero__cta reveal">
+        <a href="#projects" class="btn btn--primary">Lihat Proyek</a>
+        <a href="#contact"  class="btn btn--ghost">Hubungi Saya</a>
+      </div>
+    </div>
+    <div class="hero__scroll-hint">
+      <span>Scroll</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ─── ABOUT ─────────────────────────────────────────────────── -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="section__label reveal">01 — Tentang Saya</div>
+      <div class="about__grid">
+
+        <!-- Photo -->
+        <div class="about__photo reveal">
+          <div class="about__photo-frame">
+            <img src="assets/image/foto profil.jpg" alt="Rizky Eka Ferdiansyah" />
+            <div class="about__photo-deco"></div>
+          </div>
+        </div>
+
+        <div class="about__text reveal">
+          <h2 class="section__title">Siapa Saya?</h2>
+          <p>
+            Lulusan S1 Informatika dari <strong>Universitas PGRI Yogyakarta</strong>
+            (lulus Juli 2026). Saya adalah individu yang rajin, jujur, disiplin,
+            terstruktur, dan memiliki keinginan kuat untuk terus belajar di bidang
+            teknologi dan pengembangan perangkat lunak.
+          </p>
+          <p>
+            Pengalaman saya mencakup studi independen bersertifikat (MSIB) di
+            <strong>PT RevoU</strong> fokus pada Software Engineering &amp; Data,
+            hingga berbagai peran operasional yang melatih kemampuan manajemen
+            dan komunikasi saya.
+          </p>
+          <div class="about__meta">
+            <div class="about__meta-item">
+              <span class="about__meta-label">Lahir</span>
+              <span>19 Januari 2004 — Bumi Harapan</span>
+            </div>
+            <div class="about__meta-item">
+              <span class="about__meta-label">Lokasi</span>
+              <span>Tamantirto, Bantul, Yogyakarta</span>
+            </div>
+            <div class="about__meta-item">
+              <span class="about__meta-label">Minat</span>
+              <span>Novel &nbsp;·&nbsp; Film &nbsp;·&nbsp; Tech</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about__achievements reveal">
+          <h3 class="about__ach-title">Pencapaian &amp; Organisasi</h3>
+          <ul class="about__ach-list">
+            <li>
+              <span class="ach-icon">🏆</span>
+              <span>Ketua OSIS — SMA Islam Darussalam</span>
+            </li>
+            <li>
+              <span class="ach-icon">🥈</span>
+              <span>Juara II Senior Pemula Taekwondo Tingkat Daerah</span>
+            </li>
+            <li>
+              <span class="ach-icon">🤖</span>
+              <span>Lomba Robotik Internasional — HMP UPY Informatika</span>
+            </li>
+            <li>
+              <span class="ach-icon">📜</span>
+              <span>MSIB Kampus Merdeka — PT RevoU</span>
+            </li>
+            <li>
+              <span class="ach-icon">🎓</span>
+              <span>Anggota Aktif HMP Informatika UPY</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── SKILLS ────────────────────────────────────────────────── -->
+  <section class="section skills" id="skills">
+    <div class="container">
+      <div class="section__label reveal">02 — Keahlian</div>
+      <h2 class="section__title reveal">Stack &amp; Tools</h2>
+
+      <!-- Featured skills -->
+      <div class="skills__featured reveal">
+        <div class="skill-card skill-card--js">
+          <div class="skill-card__icon">JS</div>
+          <div class="skill-card__info">
+            <h3>JavaScript</h3>
+            <p>Logika pemrograman, manipulasi DOM, dan pengembangan aplikasi web interaktif.</p>
+          </div>
+          <div class="skill-card__bar"><div class="skill-card__fill" data-w="80"></div></div>
+        </div>
+        <div class="skill-card skill-card--css">
+          <div class="skill-card__icon">CSS</div>
+          <div class="skill-card__info">
+            <h3>HTML &amp; CSS</h3>
+            <p>Markup semantik dan styling responsif dengan pendekatan mobile-first.</p>
+          </div>
+          <div class="skill-card__bar"><div class="skill-card__fill" data-w="85"></div></div>
+        </div>
+        <div class="skill-card skill-card--flutter">
+          <div class="skill-card__icon">FL</div>
+          <div class="skill-card__info">
+            <h3>Flutter</h3>
+            <p>Pengembangan aplikasi mobile cross-platform menggunakan Dart &amp; Flutter SDK.</p>
+          </div>
+          <div class="skill-card__bar"><div class="skill-card__fill" data-w="70"></div></div>
+        </div>
+      </div>
+
+      <!-- Other skills -->
+      <div class="skills__other reveal">
+        <div class="skill-pill">PHP</div>
+        <div class="skill-pill">Java</div>
+        <div class="skill-pill">Microsoft Word</div>
+        <div class="skill-pill">Microsoft Excel</div>
+        <div class="skill-pill">Problem Solving</div>
+        <div class="skill-pill">Data Analysis</div>
+        <div class="skill-pill">Team Collaboration</div>
+        <div class="skill-pill">Content Management</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── PROJECTS ──────────────────────────────────────────────── -->
+  <section class="section projects" id="projects">
+    <div class="container">
+      <div class="section__label reveal">03 — Portofolio</div>
+      <h2 class="section__title reveal">Proyek Pilihan</h2>
+
+      <div class="projects__grid">
+
+        <!-- Card 1 — GEA App -->
+        <article class="project-card reveal">
+          <div class="project-card__img">
+            <img src="https://placehold.co/600x340/0d0d14/7c3aed?text=Project+01" alt="GEA App — Flutter Emergency App" />
+            <div class="project-card__overlay">
+              <a href="https://github.com/rizkyekaferdiansyah/gea_app" target="_blank" rel="noopener noreferrer" class="project-card__link" aria-label="Lihat proyek">↗</a>
+            </div>
+          </div>
+          <div class="project-card__body">
+            <div class="project-card__tags">
+              <span class="tag">Flutter</span>
+              <span class="tag">Firebase</span>
+              <span class="tag">Google Maps</span>
+              <span class="tag">Dart</span>
+            </div>
+            <h3 class="project-card__title">GEA App</h3>
+            <p class="project-card__desc">
+              Aplikasi mobile cross-platform berbasis Flutter dengan integrasi Firebase (Auth, Firestore, Storage, Messaging). Dilengkapi fitur geolokasi, Google Maps, video player, push notification, dan image picker.
+            </p>
+            <div class="project-card__links">
+              <a href="https://github.com/rizkyekaferdiansyah/gea_app" target="_blank" rel="noopener noreferrer" class="project-link">GitHub →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="project-card reveal">
+          <div class="project-card__img">
+            <img src="https://placehold.co/600x340/0d0d14/06b6d4?text=Project+02" alt="Mobile App Project" />
+            <div class="project-card__overlay">
+              <a href="#" class="project-card__link" aria-label="Lihat proyek">↗</a>
+            </div>
+          </div>
+          <div class="project-card__body">
+            <div class="project-card__tags">
+              <span class="tag">Flutter</span>
+              <span class="tag">Dart</span>
+            </div>
+            <h3 class="project-card__title">Mobile App (Flutter)</h3>
+            <p class="project-card__desc">
+              Aplikasi mobile cross-platform dengan Flutter. Menerapkan arsitektur clean code, state management, dan integrasi dengan REST API.
+            </p>
+            <div class="project-card__links">
+              <a href="#" class="project-link">Demo →</a>
+              <a href="#" class="project-link project-link--muted">GitHub →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="project-card reveal">
+          <div class="project-card__img">
+            <img src="https://placehold.co/600x340/0d0d14/10b981?text=Project+03" alt="Data Project" />
+            <div class="project-card__overlay">
+              <a href="#" class="project-card__link" aria-label="Lihat proyek">↗</a>
+            </div>
+          </div>
+          <div class="project-card__body">
+            <div class="project-card__tags">
+              <span class="tag">Data Analysis</span>
+              <span class="tag">PHP</span>
+            </div>
+            <h3 class="project-card__title">Data Engineering Project</h3>
+            <p class="project-card__desc">
+              Proyek pengolahan data dari program MSIB RevoU. Meliputi pipeline data, analisis, dan visualisasi untuk pengambilan keputusan berbasis data.
+            </p>
+            <div class="project-card__links">
+              <a href="#" class="project-link">Demo →</a>
+              <a href="#" class="project-link project-link--muted">GitHub →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="project-card reveal">
+          <div class="project-card__img">
+            <img src="https://placehold.co/600x340/0d0d14/f59e0b?text=Project+04" alt="PHP Backend Project" />
+            <div class="project-card__overlay">
+              <a href="#" class="project-card__link" aria-label="Lihat proyek">↗</a>
+            </div>
+          </div>
+          <div class="project-card__body">
+            <div class="project-card__tags">
+              <span class="tag">PHP</span>
+              <span class="tag">MySQL</span>
+            </div>
+            <h3 class="project-card__title">Backend System (PHP)</h3>
+            <p class="project-card__desc">
+              Sistem backend berbasis PHP dengan manajemen database MySQL. Mencakup autentikasi pengguna, CRUD operations, dan REST API sederhana.
+            </p>
+            <div class="project-card__links">
+              <a href="#" class="project-link">Demo →</a>
+              <a href="#" class="project-link project-link--muted">GitHub →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 5 -->
+        <article class="project-card reveal">
+          <div class="project-card__img">
+            <img src="https://placehold.co/600x340/0d0d14/e879f9?text=Project+05" alt="Java Project" />
+            <div class="project-card__overlay">
+              <a href="#" class="project-card__link" aria-label="Lihat proyek">↗</a>
+            </div>
+          </div>
+          <div class="project-card__body">
+            <div class="project-card__tags">
+              <span class="tag">Java</span>
+              <span class="tag">OOP</span>
+            </div>
+            <h3 class="project-card__title">Java Application</h3>
+            <p class="project-card__desc">
+              Aplikasi desktop berbasis Java dengan penerapan prinsip Object-Oriented Programming, design pattern, dan antarmuka pengguna yang intuitif.
+            </p>
+            <div class="project-card__links">
+              <a href="#" class="project-link">Demo →</a>
+              <a href="#" class="project-link project-link--muted">GitHub →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 6 — CTA -->
+        <article class="project-card project-card--cta reveal">
+          <div class="project-card__cta-inner">
+            <div class="cta-plus">+</div>
+            <h3>Proyek Lainnya</h3>
+            <p>Lebih banyak proyek tersedia di GitHub saya.</p>
+            <a
+              href="https://github.com/rizkyekaferdiansyah"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn--ghost btn--sm"
+            >Kunjungi GitHub</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── EXPERIENCE ──────────────────────────────────────────── -->
+  <section class="section experience" id="experience">
+    <div class="container">
+      <div class="section__label reveal">04 — Pengalaman</div>
+      <h2 class="section__title reveal">Pengalaman Kerja</h2>
+
+      <div class="exp__timeline">
+
+        <!-- 1 -->
+        <div class="exp__item reveal">
+          <div class="exp__marker">
+            <div class="exp__dot"></div>
+            <div class="exp__line"></div>
+          </div>
+          <div class="exp__card">
+            <div class="exp__card-header">
+              <div>
+                <h3 class="exp__role">Studi Independen</h3>
+                <p class="exp__company">PT RevoU — Program Kampus Merdeka (MSIB)</p>
+              </div>
+              <span class="exp__badge exp__badge--tech">Tech</span>
+            </div>
+            <ul class="exp__duties">
+              <li>Terpilih sebagai peserta program Studi Independen Bersertifikat (MSIB) Kampus Merdeka untuk mendalami praktik industri Software Engineering dan pengolahan data.</li>
+              <li>Mempelajari dan mengimplementasikan praktik terbaik dalam pengembangan perangkat lunak, serta berkolaborasi dalam tim untuk menyelesaikan proyek berbasis studi kasus nyata.</li>
+              <li>Meningkatkan kemampuan pemecahan masalah (problem solving) melalui logika pemrograman dan perancangan sistem.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 2 -->
+        <div class="exp__item reveal">
+          <div class="exp__marker">
+            <div class="exp__dot"></div>
+            <div class="exp__line"></div>
+          </div>
+          <div class="exp__card">
+            <div class="exp__card-header">
+              <div>
+                <h3 class="exp__role">Manajer Operasional &amp; Host Streamer</h3>
+                <p class="exp__company">Studio Gaming</p>
+              </div>
+              <span class="exp__badge exp__badge--ops">Ops</span>
+            </div>
+            <ul class="exp__duties">
+              <li>Memimpin operasional harian studio gaming, memastikan seluruh jadwal produksi dan siaran langsung (live streaming) berjalan lancar dan tepat waktu.</li>
+              <li>Berperan aktif sebagai host streamer, membangun interaksi yang menarik, dinamis, dan responsif dengan komunitas audiens.</li>
+              <li>Berkolaborasi dengan tim produksi dalam merancang dan mengeksekusi ide konten kreatif guna meningkatkan engagement dan retensi penonton.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 3 -->
+        <div class="exp__item reveal">
+          <div class="exp__marker">
+            <div class="exp__dot"></div>
+            <div class="exp__line"></div>
+          </div>
+          <div class="exp__card">
+            <div class="exp__card-header">
+              <div>
+                <h3 class="exp__role">Barista</h3>
+                <p class="exp__company">Peacook Coffee — Yogyakarta</p>
+              </div>
+              <span class="exp__badge exp__badge--service">Service</span>
+            </div>
+            <ul class="exp__duties">
+              <li>Menyajikan berbagai varian minuman kopi dan non-kopi dengan standar kualitas, takaran, dan konsistensi yang tinggi.</li>
+              <li>Memberikan pelayanan pelanggan yang ramah dan komunikatif untuk memastikan pengalaman kunjungan yang memuaskan.</li>
+              <li>Menjaga kebersihan area bar serta melakukan pengecekan ketersediaan bahan baku (inventory) secara berkala.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 4 -->
+        <div class="exp__item reveal">
+          <div class="exp__marker">
+            <div class="exp__dot"></div>
+            <div class="exp__line"></div>
+          </div>
+          <div class="exp__card">
+            <div class="exp__card-header">
+              <div>
+                <h3 class="exp__role">Kitchen Crew</h3>
+                <p class="exp__company">Kedai Susu Neneners — PT Tasca Raya Group, Yogyakarta</p>
+              </div>
+              <span class="exp__badge exp__badge--service">Service</span>
+            </div>
+            <ul class="exp__duties">
+              <li>Bertanggung jawab atas persiapan dan penyajian pesanan pelanggan dari area dapur dengan cepat dan mengutamakan standar higienitas.</li>
+              <li>Memastikan standar keamanan makanan (Food Safety) dan area kerja selalu terjaga sesuai SOP perusahaan.</li>
+              <li>Bekerja sama dengan tim secara efisien untuk memastikan kelancaran operasional kedai, terutama pada jam-jam sibuk (rush hour).</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 5 -->
+        <div class="exp__item reveal">
+          <div class="exp__marker">
+            <div class="exp__dot"></div>
+            <div class="exp__line"></div>
+          </div>
+          <div class="exp__card">
+            <div class="exp__card-header">
+              <div>
+                <h3 class="exp__role">Staf Tata Usaha (Administrasi)</h3>
+                <p class="exp__company">Madrasah Diniyah Ponpes Darussalam — Palembang</p>
+              </div>
+              <span class="exp__badge exp__badge--admin">Admin</span>
+            </div>
+            <ul class="exp__duties">
+              <li>Mengelola administrasi madrasah secara terstruktur, termasuk penyusunan jadwal mengajar guru dan pendataan informasi siswa yang akurat.</li>
+              <li>Memastikan kegiatan belajar mengajar berjalan kondusif melalui pemantauan kelas harian.</li>
+              <li>Menunjukkan inisiatif dan fleksibilitas dengan bertindak sebagai pengajar pengganti ketika guru utama berhalangan hadir.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 6 -->
+        <div class="exp__item reveal">
+          <div class="exp__marker">
+            <div class="exp__dot"></div>
+            <div class="exp__line"></div>
+          </div>
+          <div class="exp__card">
+            <div class="exp__card-header">
+              <div>
+                <h3 class="exp__role">Staf Layanan Cetak &amp; Administrasi</h3>
+                <p class="exp__company">Foto Copy Darussalam — Palembang</p>
+              </div>
+              <span class="exp__badge exp__badge--admin">Admin</span>
+            </div>
+            <ul class="exp__duties">
+              <li>Memberikan layanan pencetakan, fotokopi, dan proses editing dokumen ringan dengan cepat sesuai instruksi pelanggan.</li>
+              <li>Mengelola transaksi penjualan Alat Tulis Kantor (ATK) dan membangun komunikasi yang baik dengan pelanggan.</li>
+              <li>Mengoperasikan serta melakukan perawatan dasar pada perangkat cetak untuk memastikan kelancaran pelayanan.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 7 -->
+        <div class="exp__item reveal">
+          <div class="exp__marker">
+            <div class="exp__dot"></div>
+          </div>
+          <div class="exp__card">
+            <div class="exp__card-header">
+              <div>
+                <h3 class="exp__role">Staf Operasional Koperasi</h3>
+                <p class="exp__company">Koperasi Darussalam — Palembang</p>
+              </div>
+              <span class="exp__badge exp__badge--ops">Ops</span>
+            </div>
+            <ul class="exp__duties">
+              <li>Melayani transaksi pembelian pelanggan dengan teliti, jujur, dan ramah.</li>
+              <li>Mengelola perputaran stok barang (inventory management), melakukan stock opname ringan, dan memastikan barang selalu tertata serta siap jual.</li>
+              <li>Bertanggung jawab penuh atas keamanan, ketertiban, dan kebersihan fasilitas koperasi.</li>
+            </ul>
+          </div>
+        </div>
+
+      </div><!-- /.exp__timeline -->
+    </div>
+  </section>
+
+  <!-- ─── CONTACT ───────────────────────────────────────────────── -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section__label reveal">05 — Kontak</div>
+      <h2 class="section__title reveal">Mari Terhubung</h2>
+      <p class="contact__sub reveal">
+        Terbuka untuk peluang kerja, kolaborasi proyek, atau sekadar ngobrol soal tech.
+      </p>
+
+      <div class="contact__grid">
+        <!-- Info -->
+        <div class="contact__info reveal">
+          <a href="tel:+6282210503175" class="contact__item">
+            <span class="contact__item-icon">📞</span>
+            <div>
+              <span class="contact__item-label">Telepon</span>
+              <span class="contact__item-val">082210503175</span>
+            </div>
+          </a>
+          <a href="mailto:kikibang04@gmail.com" class="contact__item">
+            <span class="contact__item-icon">✉️</span>
+            <div>
+              <span class="contact__item-label">Email</span>
+              <span class="contact__item-val">kikibang04@gmail.com</span>
+            </div>
+          </a>
+          <a
+            href="https://linkedin.com/in/bang-kiki-41397424a"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="contact__item"
+          >
+            <span class="contact__item-icon">🔗</span>
+            <div>
+              <span class="contact__item-label">LinkedIn</span>
+              <span class="contact__item-val">bang-kiki-41397424a</span>
+            </div>
+          </a>
+          <div class="contact__item contact__item--no-link">
+            <span class="contact__item-icon">📍</span>
+            <div>
+              <span class="contact__item-label">Lokasi</span>
+              <span class="contact__item-val">Tamantirto, Bantul, Yogyakarta</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Form -->
+        <form class="contact__form reveal" id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="fname">Nama</label>
+            <input type="text" id="fname" name="name" placeholder="Nama lengkap Anda" required />
+          </div>
+          <div class="form-group">
+            <label for="femail">Email</label>
+            <input type="email" id="femail" name="email" placeholder="email@contoh.com" required />
+          </div>
+          <div class="form-group">
+            <label for="fmsg">Pesan</label>
+            <textarea id="fmsg" name="message" rows="5" placeholder="Tulis pesan Anda di sini…" required></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full">
+            <span class="btn-text">Kirim Pesan</span>
+            <span class="btn-icon">→</span>
+          </button>
+          <p class="form__note" id="formNote" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── FOOTER ────────────────────────────────────────────────── -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a href="#hero" class="nav__logo-img footer__logo-img">
+        <img src="assets/image/foto profil.jpg" alt="Rizky Eka Ferdiansyah" />
+      </a>
+      <p class="footer__copy">© 2026 Rizky Eka Ferdiansyah. Dibuat dengan ❤️ dan banyak ☕</p>
+      <div class="footer__socials">
+        <a href="https://linkedin.com/in/bang-kiki-41397424a" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">in</a>
+        <a href="https://github.com/rizkyekaferdiansyah" target="_blank" rel="noopener noreferrer" aria-label="GitHub">gh</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
