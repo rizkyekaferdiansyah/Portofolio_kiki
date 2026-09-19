@@ -578,23 +578,6 @@ ul  { list-style: none; }
   line-height: 1.6;
 }
 
-.skill-card__bar {
-  margin-top: 1.25rem;
-  height: 4px;
-  background: var(--bg-2);
-  border-radius: 2px;
-  overflow: hidden;
-}
-.skill-card__fill {
-  height: 100%;
-  width: 0;
-  border-radius: 2px;
-  transition: width 1.2s cubic-bezier(0.4, 0, 0.2, 1);
-}
-.skill-card--js .skill-card__fill     { background: #f7df1e; }
-.skill-card--css .skill-card__fill    { background: #06b6d4; }
-.skill-card--flutter .skill-card__fill{ background: var(--accent); }
-
 /* Pills */
 .skills__other {
   display: flex;

@@ -94,27 +94,6 @@
   elements.forEach(el => observer.observe(el));
 })();
 
-/* ── SKILL BAR ANIMATION ─────────────────────────────────────── */
-(function initSkillBars() {
-  const fills = document.querySelectorAll('.skill-card__fill');
-
-  const observer = new IntersectionObserver(
-    (entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          const el = entry.target;
-          const target = el.getAttribute('data-w') || '0';
-          el.style.width = target + '%';
-          observer.unobserve(el);
-        }
-      });
-    },
-    { threshold: 0.5 }
-  );
-
-  fills.forEach(el => observer.observe(el));
-})();
-
 /* ── CONTACT FORM ─────────────────────────────────────────────── */
 (function initForm() {
   const form = document.getElementById('contactForm');
