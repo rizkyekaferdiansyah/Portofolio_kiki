@@ -1,43 +1,23 @@
-/* ═══════════════════════════════════════════════════════════════
-   PORTFOLIO SCRIPT — Rizky Eka Ferdiansyah
-   ═══════════════════════════════════════════════════════════════ */
-
 'use strict';
 
-/* ── CURSOR GLOW ──────────────────────────────────────────────── */
-(function initCursorGlow() {
-  const glow = document.getElementById('cursorGlow');
-  if (!glow || window.matchMedia('(pointer: coarse)').matches) {
-    if (glow) glow.style.display = 'none';
-    return;
-  }
-  document.addEventListener('mousemove', (e) => {
-    glow.style.left = e.clientX + 'px';
-    glow.style.top  = e.clientY + 'px';
-  });
-})();
-
-/* ── NAV: SCROLL CLASS & ACTIVE LINK ─────────────────────────── */
+/* ── NAV: scroll class + active link ────────────────────────── */
 (function initNav() {
   const nav      = document.getElementById('nav');
   const burger   = document.getElementById('navBurger');
   const navLinks = document.getElementById('navLinks');
   const links    = navLinks.querySelectorAll('.nav__link');
 
-  // Sticky style on scroll
   window.addEventListener('scroll', () => {
     nav.classList.toggle('scrolled', window.scrollY > 40);
   }, { passive: true });
 
-  // Burger toggle
   burger.addEventListener('click', () => {
-    const isOpen = burger.classList.toggle('open');
-    navLinks.classList.toggle('open', isOpen);
-    burger.setAttribute('aria-expanded', isOpen);
-    document.body.style.overflow = isOpen ? 'hidden' : '';
+    const open = burger.classList.toggle('open');
+    navLinks.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', open);
+    document.body.style.overflow = open ? 'hidden' : '';
   });
 
-  // Close mobile menu on link click
   links.forEach(link => {
     link.addEventListener('click', () => {
       burger.classList.remove('open');
@@ -47,51 +27,77 @@
     });
   });
 
-  // Active link on scroll using IntersectionObserver
   const sections = document.querySelectorAll('section[id]');
-
-  const sectionObserver = new IntersectionObserver(
-    (entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          links.forEach(l => l.classList.remove('active'));
-          const active = navLinks.querySelector(`a[href="#${entry.target.id}"]`);
-          if (active) active.classList.add('active');
-        }
-      });
-    },
-    { rootMargin: '-40% 0px -55% 0px' }
-  );
-
-  sections.forEach(s => sectionObserver.observe(s));
+  new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        links.forEach(l => l.classList.remove('active'));
+        const a = navLinks.querySelector(`a[href="#${e.target.id}"]`);
+        if (a) a.classList.add('active');
+      }
+    });
+  }, { rootMargin: '-40% 0px -55% 0px' }).observe
+    ? sections.forEach(s => {
+        new IntersectionObserver((entries) => {
+          entries.forEach(e => {
+            if (e.isIntersecting) {
+              links.forEach(l => l.classList.remove('active'));
+              const a = navLinks.querySelector(`a[href="#${e.target.id}"]`);
+              if (a) a.classList.add('active');
+            }
+          });
+        }, { rootMargin: '-40% 0px -55% 0px' }).observe(s);
+      })
+    : null;
 })();
 
-/* ── REVEAL ON SCROLL ─────────────────────────────────────────── */
+/* ── REVEAL ON SCROLL ────────────────────────────────────────── */
 (function initReveal() {
-  const elements = document.querySelectorAll('.reveal');
+  const els = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry, i) => {
+      if (entry.isIntersecting) {
+        const parent = entry.target.closest('.container') || document.body;
+        const siblings = Array.from(parent.querySelectorAll('.reveal:not(.visible)'));
+        const delay = Math.min(siblings.indexOf(entry.target) * 70, 350);
+        setTimeout(() => entry.target.classList.add('visible'), delay);
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.1 });
+  els.forEach(el => observer.observe(el));
+})();
 
-  const observer = new IntersectionObserver(
-    (entries) => {
-      entries.forEach((entry, i) => {
-        if (entry.isIntersecting) {
-          // Stagger children within the same parent
-          const siblings = entry.target.closest('.container')
-            ? Array.from(entry.target.closest('.container').querySelectorAll('.reveal:not(.visible)'))
-            : [];
-          const delay = siblings.indexOf(entry.target) * 80;
+/* ── EXPERIENCE TABS ─────────────────────────────────────────── */
+(function initExpTabs() {
+  const tabs   = document.querySelectorAll('.exp__tab');
+  const panels = document.querySelectorAll('.exp__panel');
 
-          setTimeout(() => {
-            entry.target.classList.add('visible');
-          }, Math.min(delay, 400));
+  tabs.forEach(tab => {
+    tab.addEventListener('click', () => {
+      const target = tab.dataset.tab;
 
-          observer.unobserve(entry.target);
+      tabs.forEach(t => t.classList.remove('exp__tab--active'));
+      tab.classList.add('exp__tab--active');
+
+      panels.forEach(panel => {
+        const isTarget = panel.id === `tab-${target}`;
+        panel.classList.toggle('exp__panel--hidden', !isTarget);
+
+        // Re-trigger reveal animations for newly visible panel
+        if (isTarget) {
+          panel.querySelectorAll('.reveal:not(.visible)').forEach((el, i) => {
+            setTimeout(() => el.classList.add('visible'), i * 70);
+          });
         }
       });
-    },
-    { threshold: 0.12 }
-  );
+    });
+  });
 
-  elements.forEach(el => observer.observe(el));
+  // Trigger reveals for default visible panel
+  document.querySelectorAll('#tab-tech .reveal').forEach((el, i) => {
+    setTimeout(() => el.classList.add('visible'), i * 70 + 100);
+  });
 })();
 
 /* ── CONTACT FORM ─────────────────────────────────────────────── */
@@ -100,8 +106,11 @@
   const note = document.getElementById('formNote');
   if (!form) return;
 
- 
-  const FORMSPREE_ENDPOINT = 'https://formspree.io/f/meaoorbv';
+  // ⚠️  Ganti URL di bawah dengan endpoint Formspree kamu
+  // 1. Daftar gratis di https://formspree.io
+  // 2. Buat form baru → salin endpoint
+  // 3. Tempel di sini
+  const FORMSPREE_ENDPOINT = 'https://formspree.io/f/GANTI_DENGAN_ID_KAMU';
 
   form.addEventListener('submit', async (e) => {
     e.preventDefault();
@@ -112,62 +121,44 @@
     const email   = form.email.value.trim();
     const message = form.message.value.trim();
 
-    // Validasi
     if (!name || !email || !message) {
       note.textContent = 'Harap isi semua kolom.';
       note.classList.add('error');
       return;
     }
-    const emailRe = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-    if (!emailRe.test(email)) {
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
       note.textContent = 'Format email tidak valid.';
       note.classList.add('error');
       return;
     }
 
-    // Loading state
     const btn     = form.querySelector('.btn');
     const btnText = btn.querySelector('.btn-text');
-    btn.disabled      = true;
+    btn.disabled        = true;
     btnText.textContent = 'Mengirim…';
 
     try {
-      const res = await fetch(FORMSPREE_ENDPOINT, {
+      const res  = await fetch(FORMSPREE_ENDPOINT, {
         method:  'POST',
-        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
         body: JSON.stringify({ name, email, message }),
       });
-
       const data = await res.json();
 
       if (res.ok) {
         note.textContent = '✅ Pesan terkirim! Saya akan segera membalas.';
         form.reset();
       } else {
-        // Formspree error detail
-        const errMsg = data?.errors?.map(e => e.message).join(', ') || 'Gagal mengirim pesan.';
-        note.textContent = `❌ ${errMsg}`;
+        const msg = data?.errors?.map(e => e.message).join(', ') || 'Gagal mengirim.';
+        note.textContent = `❌ ${msg}`;
         note.classList.add('error');
       }
-    } catch (err) {
+    } catch {
       note.textContent = '❌ Koneksi gagal. Coba lagi beberapa saat.';
       note.classList.add('error');
     } finally {
-      btn.disabled      = false;
+      btn.disabled        = false;
       btnText.textContent = 'Kirim Pesan';
     }
-  });
-})();
-
-/* ── SMOOTH SECTION TRANSITION (extra flair) ──────────────────── */
-(function initSectionGlow() {
-  // Assign subtle ambient colors to alternating sections
-  const sections = document.querySelectorAll('.section');
-  const colors = [
-    'rgba(124, 58, 237, 0.03)',
-    'rgba(6, 182, 212, 0.03)',
-  ];
-  sections.forEach((s, i) => {
-    s.style.background = s.style.background || (i % 2 === 0 ? '' : colors[i % colors.length]);
   });
 })();

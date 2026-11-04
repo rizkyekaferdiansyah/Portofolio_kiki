@@ -7,25 +7,19 @@
   <link rel="stylesheet" href="style.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap"
-    rel="stylesheet"
-  />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
 </head>
 <body>
 
-  <!-- ─── CURSOR GLOW ─────────────────────────────────────────── -->
-  <div class="cursor-glow" id="cursorGlow"></div>
-
-  <!-- ─── NAV ─────────────────────────────────────────────────── -->
+  <!-- ── NAV ──────────────────────────────────────────────────── -->
   <nav class="nav" id="nav">
     <a href="#hero" class="nav__brand">
-      <div class="nav__logo-img">
+      <div class="nav__avatar">
         <img src="assets/image/foto profil.jpg" alt="Rizky Eka Ferdiansyah" />
       </div>
-      <span class="nav__brand-name">Rizky Eka Ferdiansyah</span>
+      <span class="nav__name">Rizky Eka Ferdiansyah</span>
     </a>
-    <button class="nav__burger" id="navBurger" aria-label="Toggle menu">
+    <button class="nav__burger" id="navBurger" aria-label="Toggle menu" aria-expanded="false">
       <span></span><span></span><span></span>
     </button>
     <ul class="nav__links" id="navLinks">
@@ -38,336 +32,391 @@
     </ul>
   </nav>
 
-  <!-- ─── HERO ─────────────────────────────────────────────────── -->
+  <!-- ── HERO ─────────────────────────────────────────────────── -->
   <section class="hero" id="hero">
-    <div class="hero__bg-grid"></div>
-    <div class="hero__content">
-      <p class="hero__eyebrow reveal">Halo, saya</p>
-      <h1 class="hero__name reveal">
-        Rizky Eka<br /><span class="accent">Ferdiansyah</span>
-      </h1>
-      <p class="hero__tagline reveal">
-        Software &amp; Data Enthusiast &nbsp;·&nbsp; S1 Informatika UPY
-      </p>
-      <div class="hero__cta reveal">
-        <a href="#projects" class="btn btn--primary">Lihat Proyek</a>
-        <a href="#contact"  class="btn btn--ghost">Hubungi Saya</a>
+    <div class="container hero__inner">
+      <div class="hero__left">
+        <div class="hero__status reveal">
+          <span class="status-dot"></span>
+          Available for Work
+        </div>
+        <h1 class="hero__name reveal">
+          Rizky Eka<br /><span class="txt-accent">Ferdiansyah</span>
+        </h1>
+        <p class="hero__sub reveal">
+          Software &amp; Data Enthusiast &nbsp;·&nbsp; S1 Informatika UPY<br />
+          Flutter · JavaScript · PHP · Java
+        </p>
+        <div class="hero__actions reveal">
+          <a href="#projects" class="btn btn--primary">Lihat Proyek</a>
+          <a href="#contact"  class="btn btn--outline">Hubungi Saya</a>
+        </div>
+        <div class="hero__links reveal">
+          <a href="https://github.com/rizkyekaferdiansyah" target="_blank" rel="noopener noreferrer" class="hero__ext-link">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+            GitHub
+          </a>
+          <a href="https://linkedin.com/in/bang-kiki-41397424a" target="_blank" rel="noopener noreferrer" class="hero__ext-link">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            LinkedIn
+          </a>
+        </div>
       </div>
-    </div>
-    <div class="hero__scroll-hint">
-      <span>Scroll</span>
-      <div class="hero__scroll-line"></div>
+      <div class="hero__right reveal">
+        <div class="hero__photo-wrap">
+          <img src="assets/image/foto profil.jpg" alt="Rizky Eka Ferdiansyah" class="hero__photo" />
+        </div>
+      </div>
     </div>
   </section>
 
-  <!-- ─── ABOUT ─────────────────────────────────────────────────── -->
-  <section class="section about" id="about">
+  <!-- ── ABOUT ─────────────────────────────────────────────────── -->
+  <section class="section" id="about">
     <div class="container">
-      <div class="section__label reveal">01 — Tentang Saya</div>
+      <div class="section__header reveal">
+        <span class="section__eyebrow">01 — Tentang Saya</span>
+        <h2 class="section__title">Siapa Saya?</h2>
+      </div>
       <div class="about__grid">
-
-        <!-- Photo -->
-        <div class="about__photo reveal">
-          <div class="about__photo-frame">
-            <img src="assets/image/foto profil.jpg" alt="Rizky Eka Ferdiansyah" />
-            <div class="about__photo-deco"></div>
-          </div>
-        </div>
-
-        <div class="about__text reveal">
-          <h2 class="section__title">Siapa Saya?</h2>
-          <p>
-            Lulusan S1 Informatika dari <strong>Universitas PGRI Yogyakarta</strong>
-            . Saya adalah individu yang rajin, jujur, disiplin,
-            terstruktur, dan memiliki keinginan kuat untuk terus belajar di bidang
-            teknologi dan pengembangan perangkat lunak.
-          </p>
-          <p>
-            Pengalaman saya mencakup studi independen bersertifikat (MSIB) di
-            <strong>PT RevoU</strong> fokus pada Software Engineering &amp; Data,
-            hingga berbagai peran operasional yang melatih kemampuan manajemen
-            dan komunikasi saya.
-          </p>
+        <div class="about__bio reveal">
+          <p>Lulusan S1 Informatika dari <strong>Universitas PGRI Yogyakarta</strong> (lulus Juli 2026). Saya adalah individu yang disiplin, terstruktur, dan memiliki keinginan kuat untuk terus berkembang di bidang teknologi dan pengembangan perangkat lunak.</p>
+          <p>Pengalaman saya mencakup studi independen bersertifikat (MSIB) di <strong>PT RevoU</strong> fokus pada Software Engineering &amp; Data, hingga berbagai peran operasional yang melatih kemampuan manajemen dan komunikasi.</p>
           <div class="about__meta">
-            <div class="about__meta-item">
-              <span class="about__meta-label">Lahir</span>
-              <span>19 Januari 2004 — Bumi Harapan</span>
-            </div>
-            <div class="about__meta-item">
-              <span class="about__meta-label">Lokasi</span>
-              <span>Tamantirto, Bantul, Yogyakarta</span>
-            </div>
-            <div class="about__meta-item">
-              <span class="about__meta-label">Minat</span>
-              <span>Novel &nbsp;·&nbsp; Film &nbsp;·&nbsp; Tech</span>
-            </div>
+            <div class="meta-row"><span class="meta-key">Lahir</span><span class="meta-val">19 Januari 2004 — Bumi Harapan</span></div>
+            <div class="meta-row"><span class="meta-key">Lokasi</span><span class="meta-val">Tamantirto, Bantul, Yogyakarta</span></div>
+            <div class="meta-row"><span class="meta-key">Pendidikan</span><span class="meta-val">S1 Informatika — UPY, Lulus 2026</span></div>
+            <div class="meta-row"><span class="meta-key">Minat</span><span class="meta-val">Novel · Film · Technology</span></div>
           </div>
         </div>
-
         <div class="about__achievements reveal">
-          <h3 class="about__ach-title">Pencapaian &amp; Organisasi</h3>
-          <ul class="about__ach-list">
-            <li>
-              <span class="ach-icon">🏆</span>
-              <span>Ketua OSIS — SMA Islam Darussalam</span>
-            </li>
-            <li>
-              <span class="ach-icon">🥈</span>
-              <span>Juara II Senior Pemula Taekwondo Tingkat Daerah</span>
-            </li>
-            <li>
-              <span class="ach-icon">🤖</span>
-              <span>Lomba Robotik Internasional — HMP UPY Informatika</span>
-            </li>
-            <li>
-              <span class="ach-icon">📜</span>
-              <span>MSIB Kampus Merdeka — PT RevoU</span>
-            </li>
-            <li>
-              <span class="ach-icon">🎓</span>
-              <span>Anggota Aktif HMP Informatika UPY</span>
-            </li>
+          <h3 class="about__ach-label">Pencapaian &amp; Organisasi</h3>
+          <ul class="ach-list">
+            <li class="ach-item"><span class="ach-icon">🏆</span><span>Ketua OSIS — SMA Islam Darussalam</span></li>
+            <li class="ach-item"><span class="ach-icon">🥈</span><span>Juara II Senior Pemula Taekwondo Tingkat Daerah</span></li>
+            <li class="ach-item"><span class="ach-icon">🤖</span><span>Lomba Robotik Internasional — HMP UPY Informatika</span></li>
+            <li class="ach-item"><span class="ach-icon">📜</span><span>MSIB Kampus Merdeka — PT RevoU</span></li>
+            <li class="ach-item"><span class="ach-icon">🎓</span><span>Anggota Aktif HMP Informatika UPY</span></li>
           </ul>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ─── SKILLS ────────────────────────────────────────────────── -->
-  <section class="section skills" id="skills">
+  <!-- ── SKILLS ────────────────────────────────────────────────── -->
+  <section class="section section--alt" id="skills">
     <div class="container">
-      <div class="section__label reveal">02 — Keahlian</div>
-      <h2 class="section__title reveal">Stack &amp; Tools</h2>
-
-      <!-- Featured skills -->
-      <div class="skills__featured reveal">
-        <div class="skill-card skill-card--js">
-          <div class="skill-card__icon">JS</div>
-          <div class="skill-card__info">
-            <h3>JavaScript</h3>
-            <p>Logika pemrograman, manipulasi DOM, dan pengembangan aplikasi web interaktif.</p>
-          </div>
-        </div>
-        <div class="skill-card skill-card--css">
-          <div class="skill-card__icon">CSS</div>
-          <div class="skill-card__info">
-            <h3>HTML &amp; CSS</h3>
-            <p>Markup semantik dan styling responsif dengan pendekatan mobile-first.</p>
-          </div>
-        </div>
-        <div class="skill-card skill-card--flutter">
-          <div class="skill-card__icon">FL</div>
-          <div class="skill-card__info">
-            <h3>Flutter</h3>
-            <p>Pengembangan aplikasi mobile cross-platform menggunakan Dart &amp; Flutter SDK.</p>
-          </div>
-        </div>
+      <div class="section__header reveal">
+        <span class="section__eyebrow">02 — Keahlian</span>
+        <h2 class="section__title">Stack &amp; Tools</h2>
       </div>
 
-      <!-- Other skills -->
-      <div class="skills__other reveal">
-        <div class="skill-pill">PHP</div>
-        <div class="skill-pill">Java</div>
-        <div class="skill-pill">Microsoft Word</div>
-        <div class="skill-pill">Microsoft Excel</div>
-        <div class="skill-pill">Problem Solving</div>
-        <div class="skill-pill">Data Analysis</div>
-        <div class="skill-pill">Team Collaboration</div>
-        <div class="skill-pill">Content Management</div>
-      </div>
+      <div class="skills__grid">
+
+        <!-- Frontend / Mobile -->
+        <div class="skill-group reveal">
+          <div class="skill-group__header">
+            <span class="skill-group__icon">⬡</span>
+            <h3 class="skill-group__title">Frontend &amp; Mobile</h3>
+          </div>
+          <div class="skill-group__items">
+            <div class="skill-item">
+              <span class="skill-item__badge skill-item__badge--js">JS</span>
+              <div>
+                <p class="skill-item__name">JavaScript</p>
+                <p class="skill-item__desc">DOM manipulation, web interaktif</p>
+              </div>
+            </div>
+            <div class="skill-item">
+              <span class="skill-item__badge skill-item__badge--css">CSS</span>
+              <div>
+                <p class="skill-item__name">HTML &amp; CSS</p>
+                <p class="skill-item__desc">Markup semantik, mobile-first</p>
+              </div>
+            </div>
+            <div class="skill-item">
+              <span class="skill-item__badge skill-item__badge--fl">FL</span>
+              <div>
+                <p class="skill-item__name">Flutter &amp; Dart</p>
+                <p class="skill-item__desc">Cross-platform mobile app</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Backend / Database -->
+        <div class="skill-group reveal">
+          <div class="skill-group__header">
+            <span class="skill-group__icon">⬡</span>
+            <h3 class="skill-group__title">Backend &amp; Database</h3>
+          </div>
+          <div class="skill-group__items">
+            <div class="skill-item">
+              <span class="skill-item__badge skill-item__badge--php">PHP</span>
+              <div>
+                <p class="skill-item__name">PHP</p>
+                <p class="skill-item__desc">Server-side scripting, CRUD</p>
+              </div>
+            </div>
+            <div class="skill-item">
+              <span class="skill-item__badge skill-item__badge--java">JV</span>
+              <div>
+                <p class="skill-item__name">Java</p>
+                <p class="skill-item__desc">OOP, desktop application</p>
+              </div>
+            </div>
+            <div class="skill-item">
+              <span class="skill-item__badge skill-item__badge--db">DB</span>
+              <div>
+                <p class="skill-item__name">MySQL &amp; Firebase</p>
+                <p class="skill-item__desc">Relational DB, NoSQL realtime</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tools & Other -->
+        <div class="skill-group reveal">
+          <div class="skill-group__header">
+            <span class="skill-group__icon">⬡</span>
+            <h3 class="skill-group__title">Tools &amp; Other</h3>
+          </div>
+          <div class="skill-group__items">
+            <div class="skill-item">
+              <span class="skill-item__badge skill-item__badge--py">PY</span>
+              <div>
+                <p class="skill-item__name">Python</p>
+                <p class="skill-item__desc">Data analysis, ML (K-Means)</p>
+              </div>
+            </div>
+            <div class="skill-item">
+              <span class="skill-item__badge skill-item__badge--tool">GH</span>
+              <div>
+                <p class="skill-item__name">Git &amp; GitHub</p>
+                <p class="skill-item__desc">Version control, collaboration</p>
+              </div>
+            </div>
+            <div class="skill-item">
+              <span class="skill-item__badge skill-item__badge--tool">MS</span>
+              <div>
+                <p class="skill-item__name">Microsoft Office</p>
+                <p class="skill-item__desc">Word, Excel — dokumentasi</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /.skills__grid -->
     </div>
   </section>
 
-  <!-- ─── PROJECTS ──────────────────────────────────────────────── -->
-  <section class="section projects" id="projects">
+  <!-- ── PROJECTS ──────────────────────────────────────────────── -->
+  <section class="section" id="projects">
     <div class="container">
-      <div class="section__label reveal">03 — Portofolio</div>
-      <h2 class="section__title reveal">Proyek Pilihan</h2>
+      <div class="section__header reveal">
+        <span class="section__eyebrow">03 — Portofolio</span>
+        <h2 class="section__title">Proyek Pilihan</h2>
+      </div>
 
       <div class="projects__grid">
 
-        <!-- Card 1 — GEA App -->
-        <article class="project-card reveal">
-          <div class="project-card__img">
-            <img src="https://placehold.co/600x340/0d0d14/7c3aed?text=GEA+App" alt="GEA App" />
-            <div class="project-card__overlay">
-              <a href="https://github.com/rizkyekaferdiansyah/gea_app" target="_blank" rel="noopener noreferrer" class="project-card__link" aria-label="Lihat proyek">↗</a>
+        <!-- GEA App -->
+        <article class="pcard reveal">
+          <div class="pcard__browser">
+            <div class="pcard__browser-bar">
+              <span class="pcard__dot pcard__dot--r"></span>
+              <span class="pcard__dot pcard__dot--y"></span>
+              <span class="pcard__dot pcard__dot--g"></span>
+              <span class="pcard__browser-url">gea_app · Flutter</span>
+            </div>
+            <div class="pcard__screen pcard__screen--purple">
+              <span class="pcard__screen-label">GEA App</span>
+              <span class="pcard__screen-sub">Mobile · Flutter · Firebase</span>
             </div>
           </div>
-          <div class="project-card__body">
-            <div class="project-card__tags">
-              <span class="tag">Flutter</span>
-              <span class="tag">Firebase</span>
-              <span class="tag">Google Maps</span>
-              <span class="tag">Dart</span>
+          <div class="pcard__body">
+            <div class="pcard__tags">
+              <span class="ptag">Flutter</span><span class="ptag">Firebase</span><span class="ptag">Google Maps</span><span class="ptag">Dart</span>
             </div>
-            <h3 class="project-card__title">GEA App</h3>
-            <p class="project-card__desc">
-              Aplikasi mobile cross-platform berbasis Flutter dengan integrasi Firebase (Auth, Firestore, Storage, Messaging). Dilengkapi fitur geolokasi, Google Maps, video player, dan push notification.
-            </p>
-            <div class="project-card__links">
-              <a href="https://github.com/rizkyekaferdiansyah/gea_app" target="_blank" rel="noopener noreferrer" class="project-link">GitHub →</a>
-            </div>
-          </div>
-        </article>
-
-        <!-- Card 2 — Web Pariwisata -->
-        <article class="project-card reveal">
-          <div class="project-card__img">
-            <img src="https://placehold.co/600x340/0d0d14/06b6d4?text=Web+Pariwisata" alt="Web Pariwisata" />
-            <div class="project-card__overlay">
-              <a href="https://github.com/rizkyekaferdiansyah/webpariwisata" target="_blank" rel="noopener noreferrer" class="project-card__link" aria-label="Lihat proyek">↗</a>
-            </div>
-          </div>
-          <div class="project-card__body">
-            <div class="project-card__tags">
-              <span class="tag">HTML</span>
-              <span class="tag">CSS</span>
-              <span class="tag">JavaScript</span>
-            </div>
-            <h3 class="project-card__title">Web Pariwisata</h3>
-            <p class="project-card__desc">
-              Website informasi pariwisata multi-halaman mencakup halaman home, about, hotel, tour, dan kontak. Dibangun dengan HTML, CSS, dan JavaScript murni tanpa framework.
-            </p>
-            <div class="project-card__links">
-              <a href="https://github.com/rizkyekaferdiansyah/webpariwisata" target="_blank" rel="noopener noreferrer" class="project-link">GitHub →</a>
+            <h3 class="pcard__title">GEA App</h3>
+            <p class="pcard__desc">Aplikasi mobile cross-platform berbasis Flutter dengan integrasi Firebase Auth, Firestore, Storage &amp; Messaging. Dilengkapi fitur geolokasi, Google Maps, video player, dan push notification.</p>
+            <div class="pcard__actions">
+              <a href="https://github.com/rizkyekaferdiansyah/gea_app" target="_blank" rel="noopener noreferrer" class="pcard__btn pcard__btn--gh">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+                GitHub
+              </a>
             </div>
           </div>
         </article>
 
-        <!-- Card 3 — Web Kos -->
-        <article class="project-card reveal">
-          <div class="project-card__img">
-            <img src="https://placehold.co/600x340/0d0d14/10b981?text=Web+Kos" alt="Web Kos" />
-            <div class="project-card__overlay">
-              <a href="https://github.com/rizkyekaferdiansyah/web-kos" target="_blank" rel="noopener noreferrer" class="project-card__link" aria-label="Lihat proyek">↗</a>
+        <!-- Web Pariwisata -->
+        <article class="pcard reveal">
+          <div class="pcard__browser">
+            <div class="pcard__browser-bar">
+              <span class="pcard__dot pcard__dot--r"></span><span class="pcard__dot pcard__dot--y"></span><span class="pcard__dot pcard__dot--g"></span>
+              <span class="pcard__browser-url">webpariwisata · HTML/CSS</span>
+            </div>
+            <div class="pcard__screen pcard__screen--blue">
+              <span class="pcard__screen-label">Web Pariwisata</span>
+              <span class="pcard__screen-sub">Web · HTML · CSS · JS</span>
             </div>
           </div>
-          <div class="project-card__body">
-            <div class="project-card__tags">
-              <span class="tag">HTML</span>
-              <span class="tag">CSS</span>
-              <span class="tag">Bootstrap</span>
+          <div class="pcard__body">
+            <div class="pcard__tags">
+              <span class="ptag">HTML</span><span class="ptag">CSS</span><span class="ptag">JavaScript</span>
             </div>
-            <h3 class="project-card__title">Web Kos</h3>
-            <p class="project-card__desc">
-              Website landing page untuk pencarian dan informasi kos-kosan. Menampilkan daftar kamar, fasilitas, dan informasi kontak pemilik dengan tampilan yang bersih dan responsif.
-            </p>
-            <div class="project-card__links">
-              <a href="https://github.com/rizkyekaferdiansyah/web-kos" target="_blank" rel="noopener noreferrer" class="project-link">GitHub →</a>
-            </div>
-          </div>
-        </article>
-
-        <!-- Card 4 — Bank Fanki -->
-        <article class="project-card reveal">
-          <div class="project-card__img">
-            <img src="https://placehold.co/600x340/0d0d14/f59e0b?text=Bank+Fanki" alt="Bank Fanki" />
-            <div class="project-card__overlay">
-              <a href="https://github.com/rizkyekaferdiansyah/Bank-Fanki" target="_blank" rel="noopener noreferrer" class="project-card__link" aria-label="Lihat proyek">↗</a>
-            </div>
-          </div>
-          <div class="project-card__body">
-            <div class="project-card__tags">
-              <span class="tag">PHP</span>
-              <span class="tag">CSS</span>
-              <span class="tag">JavaScript</span>
-              <span class="tag">MySQL</span>
-            </div>
-            <h3 class="project-card__title">Bank Fanki</h3>
-            <p class="project-card__desc">
-              Sistem manajemen pinjaman bank berbasis PHP. Fitur: data nasabah, manajemen pinjaman, laporan bulanan, cetak struk, tanda terima agunan, serta autentikasi login.
-            </p>
-            <div class="project-card__links">
-              <a href="https://github.com/rizkyekaferdiansyah/Bank-Fanki" target="_blank" rel="noopener noreferrer" class="project-link">GitHub →</a>
+            <h3 class="pcard__title">Web Pariwisata</h3>
+            <p class="pcard__desc">Website informasi pariwisata multi-halaman (home, about, hotel, tour, kontak). Dibangun dengan HTML, CSS, dan JavaScript murni tanpa framework.</p>
+            <div class="pcard__actions">
+              <a href="https://github.com/rizkyekaferdiansyah/webpariwisata" target="_blank" rel="noopener noreferrer" class="pcard__btn pcard__btn--gh">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+                GitHub
+              </a>
             </div>
           </div>
         </article>
 
-        <!-- Card 5 — Desktop E-Commerce -->
-        <article class="project-card reveal">
-          <div class="project-card__img">
-            <img src="https://placehold.co/600x340/0d0d14/e879f9?text=Desktop+E-Commerce" alt="Aplikasi Desktop E-Commerce" />
-            <div class="project-card__overlay">
-              <a href="https://github.com/rizkyekaferdiansyah/aplication-dekstop-ecomerce" target="_blank" rel="noopener noreferrer" class="project-card__link" aria-label="Lihat proyek">↗</a>
+        <!-- Bank Fanki -->
+        <article class="pcard reveal">
+          <div class="pcard__browser">
+            <div class="pcard__browser-bar">
+              <span class="pcard__dot pcard__dot--r"></span><span class="pcard__dot pcard__dot--y"></span><span class="pcard__dot pcard__dot--g"></span>
+              <span class="pcard__browser-url">Bank-Fanki · PHP/MySQL</span>
+            </div>
+            <div class="pcard__screen pcard__screen--amber">
+              <span class="pcard__screen-label">Bank Fanki</span>
+              <span class="pcard__screen-sub">Web App · PHP · MySQL</span>
             </div>
           </div>
-          <div class="project-card__body">
-            <div class="project-card__tags">
-              <span class="tag">Java</span>
-              <span class="tag">OOP</span>
-              <span class="tag">Desktop App</span>
+          <div class="pcard__body">
+            <div class="pcard__tags">
+              <span class="ptag">PHP</span><span class="ptag">MySQL</span><span class="ptag">JavaScript</span><span class="ptag">CSS</span>
             </div>
-            <h3 class="project-card__title">Aplikasi Desktop E-Commerce</h3>
-            <p class="project-card__desc">
-              Aplikasi desktop e-commerce berbasis Java dengan pendekatan OOP. Mencakup manajemen produk, transaksi, database, dan antarmuka pengguna grafis (GUI) yang intuitif.
-            </p>
-            <div class="project-card__links">
-              <a href="https://github.com/rizkyekaferdiansyah/aplication-dekstop-ecomerce" target="_blank" rel="noopener noreferrer" class="project-link">GitHub →</a>
-            </div>
-          </div>
-        </article>
-
-        <!-- Card 6 — K-Means -->
-        <article class="project-card reveal">
-          <div class="project-card__img">
-            <img src="https://placehold.co/600x340/0d0d14/34d399?text=K-Means+Clustering" alt="K-Means Clustering" />
-            <div class="project-card__overlay">
-              <a href="https://github.com/rizkyekaferdiansyah/K-Means" target="_blank" rel="noopener noreferrer" class="project-card__link" aria-label="Lihat proyek">↗</a>
-            </div>
-          </div>
-          <div class="project-card__body">
-            <div class="project-card__tags">
-              <span class="tag">Python</span>
-              <span class="tag">Jupyter Notebook</span>
-              <span class="tag">Machine Learning</span>
-            </div>
-            <h3 class="project-card__title">K-Means Clustering</h3>
-            <p class="project-card__desc">
-              Implementasi algoritma K-Means unsupervised learning menggunakan Python dan Jupyter Notebook. Mengelompokkan data serupa ke dalam cluster tanpa memerlukan data training.
-            </p>
-            <div class="project-card__links">
-              <a href="https://github.com/rizkyekaferdiansyah/K-Means" target="_blank" rel="noopener noreferrer" class="project-link">GitHub →</a>
+            <h3 class="pcard__title">Bank Fanki</h3>
+            <p class="pcard__desc">Sistem manajemen pinjaman bank berbasis PHP. Fitur: data nasabah, laporan bulanan, cetak struk, tanda terima agunan, serta autentikasi login.</p>
+            <div class="pcard__actions">
+              <a href="https://github.com/rizkyekaferdiansyah/Bank-Fanki" target="_blank" rel="noopener noreferrer" class="pcard__btn pcard__btn--gh">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+                GitHub
+              </a>
             </div>
           </div>
         </article>
 
-        <!-- Card 7 — Coding Camp -->
-        <article class="project-card reveal">
-          <div class="project-card__img">
-            <img src="https://placehold.co/600x340/0d0d14/f472b6?text=Coding+Camp" alt="Coding Camp RevoU" />
-            <div class="project-card__overlay">
-              <a href="https://github.com/rizkyekaferdiansyah/CodingCamp-27Apr26-rizkyekaferdiansyah" target="_blank" rel="noopener noreferrer" class="project-card__link" aria-label="Lihat proyek">↗</a>
+        <!-- Desktop E-Commerce -->
+        <article class="pcard reveal">
+          <div class="pcard__browser">
+            <div class="pcard__browser-bar">
+              <span class="pcard__dot pcard__dot--r"></span><span class="pcard__dot pcard__dot--y"></span><span class="pcard__dot pcard__dot--g"></span>
+              <span class="pcard__browser-url">aplication-dekstop-ecomerce · Java</span>
+            </div>
+            <div class="pcard__screen pcard__screen--pink">
+              <span class="pcard__screen-label">Desktop E-Commerce</span>
+              <span class="pcard__screen-sub">Desktop App · Java · OOP</span>
             </div>
           </div>
-          <div class="project-card__body">
-            <div class="project-card__tags">
-              <span class="tag">JavaScript</span>
-              <span class="tag">HTML</span>
-              <span class="tag">CSS</span>
+          <div class="pcard__body">
+            <div class="pcard__tags">
+              <span class="ptag">Java</span><span class="ptag">OOP</span><span class="ptag">Desktop App</span>
             </div>
-            <h3 class="project-card__title">Coding Camp — RevoU</h3>
-            <p class="project-card__desc">
-              Proyek web interaktif dari program Coding Camp RevoU. Menerapkan JavaScript, HTML, dan CSS untuk membangun antarmuka yang dinamis dan responsif sesuai standar industri.
-            </p>
-            <div class="project-card__links">
-              <a href="https://github.com/rizkyekaferdiansyah/CodingCamp-27Apr26-rizkyekaferdiansyah" target="_blank" rel="noopener noreferrer" class="project-link">GitHub →</a>
+            <h3 class="pcard__title">Aplikasi Desktop E-Commerce</h3>
+            <p class="pcard__desc">Aplikasi desktop e-commerce berbasis Java dengan pendekatan OOP. Mencakup manajemen produk, transaksi, database, dan antarmuka GUI yang intuitif.</p>
+            <div class="pcard__actions">
+              <a href="https://github.com/rizkyekaferdiansyah/aplication-dekstop-ecomerce" target="_blank" rel="noopener noreferrer" class="pcard__btn pcard__btn--gh">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+                GitHub
+              </a>
             </div>
           </div>
         </article>
 
-        <!-- Card 8 — CTA -->
-        <article class="project-card project-card--cta reveal">
-          <div class="project-card__cta-inner">
-            <div class="cta-plus">+</div>
+        <!-- K-Means -->
+        <article class="pcard reveal">
+          <div class="pcard__browser">
+            <div class="pcard__browser-bar">
+              <span class="pcard__dot pcard__dot--r"></span><span class="pcard__dot pcard__dot--y"></span><span class="pcard__dot pcard__dot--g"></span>
+              <span class="pcard__browser-url">K-Means · Python / Jupyter</span>
+            </div>
+            <div class="pcard__screen pcard__screen--emerald">
+              <span class="pcard__screen-label">K-Means Clustering</span>
+              <span class="pcard__screen-sub">ML · Python · Jupyter Notebook</span>
+            </div>
+          </div>
+          <div class="pcard__body">
+            <div class="pcard__tags">
+              <span class="ptag">Python</span><span class="ptag">Jupyter Notebook</span><span class="ptag">Machine Learning</span>
+            </div>
+            <h3 class="pcard__title">K-Means Clustering</h3>
+            <p class="pcard__desc">Implementasi algoritma K-Means unsupervised learning menggunakan Python. Mengelompokkan data ke dalam cluster tanpa data training.</p>
+            <div class="pcard__actions">
+              <a href="https://github.com/rizkyekaferdiansyah/K-Means" target="_blank" rel="noopener noreferrer" class="pcard__btn pcard__btn--gh">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+                GitHub
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Web Kos -->
+        <article class="pcard reveal">
+          <div class="pcard__browser">
+            <div class="pcard__browser-bar">
+              <span class="pcard__dot pcard__dot--r"></span><span class="pcard__dot pcard__dot--y"></span><span class="pcard__dot pcard__dot--g"></span>
+              <span class="pcard__browser-url">web-kos · HTML</span>
+            </div>
+            <div class="pcard__screen pcard__screen--teal">
+              <span class="pcard__screen-label">Web Kos</span>
+              <span class="pcard__screen-sub">Landing Page · HTML · CSS</span>
+            </div>
+          </div>
+          <div class="pcard__body">
+            <div class="pcard__tags">
+              <span class="ptag">HTML</span><span class="ptag">CSS</span><span class="ptag">Bootstrap</span>
+            </div>
+            <h3 class="pcard__title">Web Kos</h3>
+            <p class="pcard__desc">Landing page informasi kos-kosan. Menampilkan daftar kamar, fasilitas, dan kontak pemilik dengan tampilan bersih dan responsif.</p>
+            <div class="pcard__actions">
+              <a href="https://github.com/rizkyekaferdiansyah/web-kos" target="_blank" rel="noopener noreferrer" class="pcard__btn pcard__btn--gh">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+                GitHub
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Coding Camp -->
+        <article class="pcard reveal">
+          <div class="pcard__browser">
+            <div class="pcard__browser-bar">
+              <span class="pcard__dot pcard__dot--r"></span><span class="pcard__dot pcard__dot--y"></span><span class="pcard__dot pcard__dot--g"></span>
+              <span class="pcard__browser-url">CodingCamp-27Apr26 · JS</span>
+            </div>
+            <div class="pcard__screen pcard__screen--slate">
+              <span class="pcard__screen-label">Coding Camp RevoU</span>
+              <span class="pcard__screen-sub">Web · JavaScript · HTML · CSS</span>
+            </div>
+          </div>
+          <div class="pcard__body">
+            <div class="pcard__tags">
+              <span class="ptag">JavaScript</span><span class="ptag">HTML</span><span class="ptag">CSS</span>
+            </div>
+            <h3 class="pcard__title">Coding Camp — RevoU</h3>
+            <p class="pcard__desc">Proyek web interaktif dari program Coding Camp RevoU. Menerapkan JavaScript, HTML, dan CSS untuk antarmuka dinamis sesuai standar industri.</p>
+            <div class="pcard__actions">
+              <a href="https://github.com/rizkyekaferdiansyah/CodingCamp-27Apr26-rizkyekaferdiansyah" target="_blank" rel="noopener noreferrer" class="pcard__btn pcard__btn--gh">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+                GitHub
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- CTA -->
+        <article class="pcard pcard--cta reveal">
+          <div class="pcard__cta-inner">
+            <span class="pcard__cta-icon">→</span>
             <h3>Semua Proyek</h3>
             <p>Lihat seluruh repositori di GitHub saya.</p>
-            <a
-              href="https://github.com/rizkyekaferdiansyah"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="btn btn--ghost btn--sm"
-            >Kunjungi GitHub</a>
+            <a href="https://github.com/rizkyekaferdiansyah" target="_blank" rel="noopener noreferrer" class="btn btn--outline btn--sm">Kunjungi GitHub</a>
           </div>
         </article>
 
@@ -375,220 +424,190 @@
     </div>
   </section>
 
-  <!-- ─── EXPERIENCE ──────────────────────────────────────────── -->
-  <section class="section experience" id="experience">
+  <!-- ── EXPERIENCE ────────────────────────────────────────────── -->
+  <section class="section section--alt" id="experience">
     <div class="container">
-      <div class="section__label reveal">04 — Pengalaman</div>
-      <h2 class="section__title reveal">Pengalaman Kerja</h2>
+      <div class="section__header reveal">
+        <span class="section__eyebrow">04 — Pengalaman</span>
+        <h2 class="section__title">Pengalaman Kerja</h2>
+      </div>
 
-      <div class="exp__timeline">
+      <!-- Tab Toggle -->
+      <div class="exp__tabs reveal">
+        <button class="exp__tab exp__tab--active" data-tab="tech">Software &amp; Technology</button>
+        <button class="exp__tab" data-tab="ops">Operational &amp; Professional</button>
+      </div>
 
-        <!-- 1 -->
-        <div class="exp__item reveal">
-          <div class="exp__marker">
-            <div class="exp__dot"></div>
-            <div class="exp__line"></div>
-          </div>
-          <div class="exp__card">
-            <div class="exp__card-header">
-              <div>
-                <h3 class="exp__role">Studi Independen</h3>
-                <p class="exp__company">PT RevoU — Program Kampus Merdeka (MSIB)</p>
+      <!-- Software & Technology -->
+      <div class="exp__panel" id="tab-tech">
+        <div class="exp__timeline">
+          <div class="exp__item reveal">
+            <div class="exp__dot-wrap"><div class="exp__dot"></div><div class="exp__line"></div></div>
+            <div class="exp__card">
+              <div class="exp__card-top">
+                <div>
+                  <h3 class="exp__role">Peserta Studi Independen (MSIB)</h3>
+                  <p class="exp__org">PT RevoU — Program Kampus Merdeka</p>
+                </div>
+                <span class="exp__badge exp__badge--tech">Tech</span>
               </div>
-              <span class="exp__badge exp__badge--tech">Tech</span>
+              <ul class="exp__list">
+                <li>Terpilih sebagai peserta MSIB Kampus Merdeka untuk mendalami praktik industri Software Engineering dan pengolahan data.</li>
+                <li>Mengimplementasikan praktik terbaik pengembangan perangkat lunak dan berkolaborasi tim pada proyek studi kasus nyata.</li>
+                <li>Meningkatkan kemampuan problem solving melalui logika pemrograman dan perancangan sistem.</li>
+              </ul>
             </div>
-            <ul class="exp__duties">
-              <li>Menyelesaikan program Studi Independen Bersertifikat (MSIB) Kampus Merdeka untuk mendalami praktik industri Software Engineering dan pengolahan data.</li>
-              <li>Mempelajari dan mengimplementasikan praktik terbaik dalam pengembangan perangkat lunak, serta berkolaborasi dalam tim untuk menyelesaikan proyek berbasis studi kasus nyata.</li>
-              <li>Meningkatkan kemampuan pemecahan masalah (problem solving) melalui logika pemrograman dan perancangan sistem.</li>
-            </ul>
           </div>
         </div>
+      </div>
 
-        <!-- 2 -->
-        <div class="exp__item reveal">
-          <div class="exp__marker">
-            <div class="exp__dot"></div>
-            <div class="exp__line"></div>
-          </div>
-          <div class="exp__card">
-            <div class="exp__card-header">
-              <div>
-                <h3 class="exp__role">Manajer Operasional &amp; Host Streamer</h3>
-                <p class="exp__company">Studio Gaming</p>
+      <!-- Operational & Professional -->
+      <div class="exp__panel exp__panel--hidden" id="tab-ops">
+        <div class="exp__timeline">
+
+          <div class="exp__item reveal">
+            <div class="exp__dot-wrap"><div class="exp__dot"></div><div class="exp__line"></div></div>
+            <div class="exp__card">
+              <div class="exp__card-top">
+                <div>
+                  <h3 class="exp__role">Manajer Operasional &amp; Host Streamer</h3>
+                  <p class="exp__org">Studio Gaming</p>
+                </div>
+                <span class="exp__badge exp__badge--ops">Ops</span>
               </div>
-              <span class="exp__badge exp__badge--ops">Ops</span>
+              <ul class="exp__list">
+                <li>Memimpin operasional harian studio gaming — jadwal produksi dan siaran langsung berjalan tepat waktu.</li>
+                <li>Berperan sebagai host streamer, membangun interaksi dinamis dengan komunitas audiens.</li>
+                <li>Berkolaborasi merancang dan mengeksekusi konten kreatif untuk meningkatkan engagement penonton.</li>
+              </ul>
             </div>
-            <ul class="exp__duties">
-              <li>Memimpin operasional harian studio gaming, memastikan seluruh jadwal produksi dan siaran langsung (live streaming) berjalan lancar dan tepat waktu.</li>
-              <li>Berperan aktif sebagai host streamer, membangun interaksi yang menarik, dinamis, dan responsif dengan komunitas audiens.</li>
-              <li>Berkolaborasi dengan tim produksi dalam merancang dan mengeksekusi ide konten kreatif guna meningkatkan engagement dan retensi penonton.</li>
-            </ul>
           </div>
-        </div>
 
-        <!-- 3 -->
-        <div class="exp__item reveal">
-          <div class="exp__marker">
-            <div class="exp__dot"></div>
-            <div class="exp__line"></div>
-          </div>
-          <div class="exp__card">
-            <div class="exp__card-header">
-              <div>
-                <h3 class="exp__role">Barista</h3>
-                <p class="exp__company">Peacook Coffee — Yogyakarta</p>
+          <div class="exp__item reveal">
+            <div class="exp__dot-wrap"><div class="exp__dot"></div><div class="exp__line"></div></div>
+            <div class="exp__card">
+              <div class="exp__card-top">
+                <div>
+                  <h3 class="exp__role">Barista</h3>
+                  <p class="exp__org">Peacook Coffee — Yogyakarta</p>
+                </div>
+                <span class="exp__badge exp__badge--service">Service</span>
               </div>
-              <span class="exp__badge exp__badge--service">Service</span>
+              <ul class="exp__list">
+                <li>Menyajikan minuman kopi dan non-kopi dengan standar kualitas dan konsistensi tinggi.</li>
+                <li>Memberikan pelayanan pelanggan yang ramah dan komunikatif.</li>
+                <li>Menjaga kebersihan area bar dan pengecekan inventory secara berkala.</li>
+              </ul>
             </div>
-            <ul class="exp__duties">
-              <li>Menyajikan berbagai varian minuman kopi dan non-kopi dengan standar kualitas, takaran, dan konsistensi yang tinggi.</li>
-              <li>Memberikan pelayanan pelanggan yang ramah dan komunikatif untuk memastikan pengalaman kunjungan yang memuaskan.</li>
-              <li>Menjaga kebersihan area bar serta melakukan pengecekan ketersediaan bahan baku (inventory) secara berkala.</li>
-              <li>Mengoperasikan sistem kasir/POS (Point of Sale), memproses pembayaran tunai maupun non-tunai, dan mencatat transaksi secara akurat.</li>
-            </ul>
           </div>
-        </div>
 
-        <!-- 4 -->
-        <div class="exp__item reveal">
-          <div class="exp__marker">
-            <div class="exp__dot"></div>
-            <div class="exp__line"></div>
-          </div>
-          <div class="exp__card">
-            <div class="exp__card-header">
-              <div>
-                <h3 class="exp__role">Kitchen Crew</h3>
-                <p class="exp__company">Kedai Susu Neneners — PT Tasca Raya Group, Yogyakarta</p>
+          <div class="exp__item reveal">
+            <div class="exp__dot-wrap"><div class="exp__dot"></div><div class="exp__line"></div></div>
+            <div class="exp__card">
+              <div class="exp__card-top">
+                <div>
+                  <h3 class="exp__role">Kitchen Crew</h3>
+                  <p class="exp__org">Kedai Susu Neneners — PT Tasca Raya Group, Yogyakarta</p>
+                </div>
+                <span class="exp__badge exp__badge--service">Service</span>
               </div>
-              <span class="exp__badge exp__badge--service">Service</span>
+              <ul class="exp__list">
+                <li>Persiapan dan penyajian pesanan dengan cepat mengutamakan standar higienitas.</li>
+                <li>Memastikan standar Food Safety dan area kerja sesuai SOP perusahaan.</li>
+                <li>Bekerja efisien dalam tim terutama pada jam-jam sibuk (rush hour).</li>
+              </ul>
             </div>
-            <ul class="exp__duties">
-              <li>Bertanggung jawab atas persiapan dan penyajian pesanan pelanggan dari area dapur dengan cepat dan mengutamakan standar higienitas.</li>
-              <li>Memastikan standar keamanan makanan (Food Safety) dan area kerja selalu terjaga sesuai SOP perusahaan.</li>
-              <li>Bekerja sama dengan tim secara efisien untuk memastikan kelancaran operasional kedai, terutama pada jam-jam sibuk (rush hour).</li>
-            </ul>
           </div>
-        </div>
 
-        <!-- 5 -->
-        <div class="exp__item reveal">
-          <div class="exp__marker">
-            <div class="exp__dot"></div>
-            <div class="exp__line"></div>
-          </div>
-          <div class="exp__card">
-            <div class="exp__card-header">
-              <div>
-                <h3 class="exp__role">Staf Tata Usaha (Administrasi)</h3>
-                <p class="exp__company">Madrasah Diniyah Ponpes Darussalam — Palembang</p>
+          <div class="exp__item reveal">
+            <div class="exp__dot-wrap"><div class="exp__dot"></div><div class="exp__line"></div></div>
+            <div class="exp__card">
+              <div class="exp__card-top">
+                <div>
+                  <h3 class="exp__role">Staf Tata Usaha (Administrasi)</h3>
+                  <p class="exp__org">Madrasah Diniyah Ponpes Darussalam — Palembang</p>
+                </div>
+                <span class="exp__badge exp__badge--admin">Admin</span>
               </div>
-              <span class="exp__badge exp__badge--admin">Admin</span>
+              <ul class="exp__list">
+                <li>Mengelola administrasi madrasah: jadwal guru dan pendataan siswa secara akurat.</li>
+                <li>Memastikan KBM berjalan kondusif melalui pemantauan kelas harian.</li>
+                <li>Bertindak sebagai pengajar pengganti dengan inisiatif dan fleksibilitas tinggi.</li>
+              </ul>
             </div>
-            <ul class="exp__duties">
-              <li>Mengelola administrasi madrasah secara terstruktur, termasuk penyusunan jadwal mengajar guru dan pendataan informasi siswa yang akurat.</li>
-              <li>Memastikan kegiatan belajar mengajar berjalan kondusif melalui pemantauan kelas harian.</li>
-              <li>Menunjukkan inisiatif dan fleksibilitas dengan bertindak sebagai pengajar pengganti ketika guru utama berhalangan hadir.</li>
-            </ul>
           </div>
-        </div>
 
-        <!-- 6 -->
-        <div class="exp__item reveal">
-          <div class="exp__marker">
-            <div class="exp__dot"></div>
-            <div class="exp__line"></div>
-          </div>
-          <div class="exp__card">
-            <div class="exp__card-header">
-              <div>
-                <h3 class="exp__role">Staf Layanan Cetak &amp; Administrasi</h3>
-                <p class="exp__company">Foto Copy Darussalam — Palembang</p>
+          <div class="exp__item reveal">
+            <div class="exp__dot-wrap"><div class="exp__dot"></div><div class="exp__line"></div></div>
+            <div class="exp__card">
+              <div class="exp__card-top">
+                <div>
+                  <h3 class="exp__role">Staf Layanan Cetak &amp; Administrasi</h3>
+                  <p class="exp__org">Foto Copy Darussalam — Palembang</p>
+                </div>
+                <span class="exp__badge exp__badge--admin">Admin</span>
               </div>
-              <span class="exp__badge exp__badge--admin">Admin</span>
+              <ul class="exp__list">
+                <li>Layanan pencetakan, fotokopi, dan editing dokumen sesuai instruksi pelanggan.</li>
+                <li>Mengelola transaksi penjualan ATK dengan komunikasi pelanggan yang baik.</li>
+                <li>Mengoperasikan dan merawat dasar perangkat cetak untuk kelancaran layanan.</li>
+              </ul>
             </div>
-            <ul class="exp__duties">
-              <li>Memberikan layanan pencetakan, fotokopi, dan proses editing dokumen ringan dengan cepat sesuai instruksi pelanggan.</li>
-              <li>Mengelola transaksi penjualan Alat Tulis Kantor (ATK) dan membangun komunikasi yang baik dengan pelanggan.</li>
-              <li>Mengoperasikan serta melakukan perawatan dasar pada perangkat cetak untuk memastikan kelancaran pelayanan.</li>
-            </ul>
           </div>
-        </div>
 
-        <!-- 7 -->
-        <div class="exp__item reveal">
-          <div class="exp__marker">
-            <div class="exp__dot"></div>
-          </div>
-          <div class="exp__card">
-            <div class="exp__card-header">
-              <div>
-                <h3 class="exp__role">Staf Operasional Koperasi</h3>
-                <p class="exp__company">Koperasi Darussalam — Palembang</p>
+          <div class="exp__item reveal">
+            <div class="exp__dot-wrap"><div class="exp__dot"></div></div>
+            <div class="exp__card">
+              <div class="exp__card-top">
+                <div>
+                  <h3 class="exp__role">Staf Operasional Koperasi</h3>
+                  <p class="exp__org">Koperasi Darussalam — Palembang</p>
+                </div>
+                <span class="exp__badge exp__badge--ops">Ops</span>
               </div>
-              <span class="exp__badge exp__badge--ops">Ops</span>
+              <ul class="exp__list">
+                <li>Melayani transaksi pembelian dengan teliti, jujur, dan ramah.</li>
+                <li>Mengelola inventory, stock opname, dan memastikan barang siap jual.</li>
+                <li>Bertanggung jawab atas keamanan, ketertiban, dan kebersihan fasilitas koperasi.</li>
+              </ul>
             </div>
-            <ul class="exp__duties">
-              <li>Melayani transaksi pembelian pelanggan dengan teliti, jujur, dan ramah.</li>
-              <li>Mengelola perputaran stok barang (inventory management), melakukan stock opname ringan, dan memastikan barang selalu tertata serta siap jual.</li>
-              <li>Bertanggung jawab penuh atas keamanan, ketertiban, dan kebersihan fasilitas koperasi.</li>
-            </ul>
           </div>
-        </div>
 
-      </div><!-- /.exp__timeline -->
+        </div>
+      </div>
+
     </div>
   </section>
 
-  <!-- ─── CONTACT ───────────────────────────────────────────────── -->
-  <section class="section contact" id="contact">
+  <!-- ── CONTACT ───────────────────────────────────────────────── -->
+  <section class="section" id="contact">
     <div class="container">
-      <div class="section__label reveal">05 — Kontak</div>
-      <h2 class="section__title reveal">Mari Terhubung</h2>
-      <p class="contact__sub reveal">
-        Terbuka untuk peluang kerja, kolaborasi proyek, atau sekadar ngobrol soal tech.
-      </p>
+      <div class="section__header reveal">
+        <span class="section__eyebrow">05 — Kontak</span>
+        <h2 class="section__title">Mari Terhubung</h2>
+      </div>
+      <p class="contact__sub reveal">Terbuka untuk peluang kerja, kolaborasi proyek, atau sekadar ngobrol soal tech.</p>
 
       <div class="contact__grid">
-        <!-- Info -->
         <div class="contact__info reveal">
-          <a href="tel:+6282210503175" class="contact__item">
-            <span class="contact__item-icon">📞</span>
-            <div>
-              <span class="contact__item-label">Telepon</span>
-              <span class="contact__item-val">082210503175</span>
-            </div>
+          <a href="tel:+6282210503175" class="cinfo-item">
+            <span class="cinfo-icon">📞</span>
+            <div><span class="cinfo-label">Telepon</span><span class="cinfo-val">082210503175</span></div>
           </a>
-          <a href="mailto:kikibang04@gmail.com" class="contact__item">
-            <span class="contact__item-icon">✉️</span>
-            <div>
-              <span class="contact__item-label">Email</span>
-              <span class="contact__item-val">kikibang04@gmail.com</span>
-            </div>
+          <a href="mailto:kikibang04@gmail.com" class="cinfo-item">
+            <span class="cinfo-icon">✉️</span>
+            <div><span class="cinfo-label">Email</span><span class="cinfo-val">kikibang04@gmail.com</span></div>
           </a>
-          <a
-            href="https://linkedin.com/in/bang-kiki-41397424a"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="contact__item"
-          >
-            <span class="contact__item-icon">🔗</span>
-            <div>
-              <span class="contact__item-label">LinkedIn</span>
-              <span class="contact__item-val">bang-kiki-41397424a</span>
-            </div>
+          <a href="https://linkedin.com/in/bang-kiki-41397424a" target="_blank" rel="noopener noreferrer" class="cinfo-item">
+            <span class="cinfo-icon">🔗</span>
+            <div><span class="cinfo-label">LinkedIn</span><span class="cinfo-val">bang-kiki-41397424a</span></div>
           </a>
-          <div class="contact__item contact__item--no-link">
-            <span class="contact__item-icon">📍</span>
-            <div>
-              <span class="contact__item-label">Lokasi</span>
-              <span class="contact__item-val">Tamantirto, Bantul, Yogyakarta</span>
-            </div>
+          <div class="cinfo-item cinfo-item--static">
+            <span class="cinfo-icon">📍</span>
+            <div><span class="cinfo-label">Lokasi</span><span class="cinfo-val">Tamantirto, Bantul, Yogyakarta</span></div>
           </div>
         </div>
 
-        <!-- Form -->
         <form class="contact__form reveal" id="contactForm" novalidate>
           <div class="form-group">
             <label for="fname">Nama</label>
@@ -612,11 +631,14 @@
     </div>
   </section>
 
-  <!-- ─── FOOTER ────────────────────────────────────────────────── -->
+  <!-- ── FOOTER ────────────────────────────────────────────────── -->
   <footer class="footer">
     <div class="container footer__inner">
-      <a href="#hero" class="nav__logo-img footer__logo-img">
-        <img src="assets/image/foto profil.jpg" alt="Rizky Eka Ferdiansyah" />
+      <a href="#hero" class="footer__brand">
+        <div class="nav__avatar">
+          <img src="assets/image/foto profil.jpg" alt="Rizky Eka Ferdiansyah" />
+        </div>
+        <span>Rizky Eka Ferdiansyah</span>
       </a>
       <p class="footer__copy">© 2026 Rizky Eka Ferdiansyah. Dibuat dengan ❤️ dan banyak ☕</p>
       <div class="footer__socials">
