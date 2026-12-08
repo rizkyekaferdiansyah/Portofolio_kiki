@@ -27,8 +27,9 @@
       <li><a href="#about"      class="nav__link">Tentang</a></li>
       <li><a href="#skills"     class="nav__link">Keahlian</a></li>
       <li><a href="#projects"   class="nav__link">Proyek</a></li>
-      <li><a href="#experience" class="nav__link">Pengalaman</a></li>
-      <li><a href="#contact"    class="nav__link">Kontak</a></li>
+      <li><a href="#certificates" class="nav__link">Sertifikat</a></li>
+      <li><a href="#experience"   class="nav__link">Pengalaman</a></li>
+      <li><a href="#contact"      class="nav__link">Kontak</a></li>
     </ul>
   </nav>
 
@@ -424,11 +425,71 @@
     </div>
   </section>
 
+  <!-- ── CERTIFICATES ─────────────────────────────────────────── -->
+  <section class="section section--alt" id="certificates">
+    <div class="container">
+      <div class="section__header reveal">
+        <span class="section__eyebrow">04 — Sertifikat</span>
+        <h2 class="section__title">Lisensi &amp; Sertifikasi</h2>
+      </div>
+      <div class="cert-filters reveal" id="certFilters"></div>
+      <div class="cert-grid" id="certGrid"></div>
+      <div class="cert-empty" id="certEmpty" hidden>
+        <p>Tidak ada sertifikat di kategori ini.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CERT MODAL ────────────────────────────────────────────── -->
+  <div class="cert-modal" id="certModal" role="dialog" aria-modal="true" aria-label="Detail Sertifikat" hidden>
+    <div class="cert-modal__backdrop" id="certModalBackdrop"></div>
+    <div class="cert-modal__box">
+      <button class="cert-modal__close" id="certModalClose" aria-label="Tutup modal">✕</button>
+
+      <!-- IMAGE viewer -->
+      <div class="cert-modal__img-wrap" id="certModalImgWrap">
+        <img id="certModalImg" src="" alt="" loading="lazy" />
+      </div>
+
+      <!-- PDF viewer -->
+      <div class="cert-modal__pdf-wrap" id="certModalPdfWrap" hidden>
+        <div class="cert-modal__pdf-loading" id="certModalPdfLoading">
+          <span class="cert-pdf-spinner"></span>
+          <span>Memuat PDF…</span>
+        </div>
+        <canvas id="certModalPdfCanvas"></canvas>
+      </div>
+
+      <!-- Info panel -->
+      <div class="cert-modal__info">
+        <div class="cert-modal__meta">
+          <span class="cert-modal__category" id="certModalCategory"></span>
+          <span class="cert-modal__date"      id="certModalDate"></span>
+          <span class="cert-modal__type"      id="certModalType" hidden></span>
+        </div>
+        <h3 class="cert-modal__title"  id="certModalTitle"></h3>
+        <p  class="cert-modal__issuer" id="certModalIssuer"></p>
+        <div class="cert-modal__detail" id="certModalDetail" hidden></div>
+        <p  class="cert-modal__desc"   id="certModalDesc"></p>
+        <div class="cert-modal__actions">
+          <a class="cert-modal__cred btn btn--primary btn--sm"
+             id="certModalCred" href="#" target="_blank" rel="noopener noreferrer" hidden>
+            🔗 Lihat Kredensial
+          </a>
+          <a class="cert-modal__pdf-btn btn btn--outline btn--sm"
+             id="certModalPdfBtn" href="#" target="_blank" rel="noopener noreferrer" hidden>
+            📄 Buka / Unduh PDF
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <!-- ── EXPERIENCE ────────────────────────────────────────────── -->
   <section class="section section--alt" id="experience">
     <div class="container">
       <div class="section__header reveal">
-        <span class="section__eyebrow">04 — Pengalaman</span>
+        <span class="section__eyebrow">05 — Pengalaman</span>
         <h2 class="section__title">Pengalaman Kerja</h2>
       </div>
 
@@ -648,6 +709,7 @@
     </div>
   </footer>
 
+  <script src="data/certificates.js"></script>
   <script src="script.js"></script>
 </body>
 </html>
