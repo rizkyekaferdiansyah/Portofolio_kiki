@@ -201,7 +201,7 @@ const CERTIFICATES = [
     organization:  "The UPY-ICCCM International Conference on Information Technology and Engineering 2024",
     period:        "29 Oktober 2024",
     description:   "Sertifikat kehadiran sebagai Participant pada konferensi internasional bertema \"Utilizing Artificial Intelligence Technology to Improve Efficiency and Productivity in Modern Society\". No: 099/LPPM-UPY/X/2024.",
-    file:          "assets/certificates/SERTIF ICCM.pdf",
+    file:          "assets/certificates/SERTIF ICCM .pdf",
     credentialUrl: ""
   },
 
